@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "haknet",
+  "version": "1.0.0",
+  "description": "Marketplace for Haknet — specialist Claude Code subagents for authorized penetration testing.",
+  "owner": {
+    "name": "ALHARAM",
+    "email": "ALHARAMM@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "haknet",
+      "displayName": "Haknet",
+      "description": "52 specialist subagents for authorized penetration testing and red team engagements.",
+      "version": "3.4.0",
+      "author": {
+        "name": "ALHARAM",
+        "url": "https://github.com/ALHARAMM"
+      },
+      "homepage": "https://github.com/ALHARAMM/Haknet",
+      "license": "MIT",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ALHARAMM/Haknet.git",
+        "path": ".",
+        "tag": "v3.4.0"
+      },
+      "keywords": [
+        "penetration-testing",
+        "red-team",
+        "security",
+        "agents"
+      ]
+    }
+  ]
+}

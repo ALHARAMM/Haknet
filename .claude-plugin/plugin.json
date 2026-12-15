@@ -1,0 +1,22 @@
+{
+  "name": "haknet",
+  "version": "3.4.0",
+  "description": "52 specialist subagents for authorized penetration testing and red team engagements \u2014 recon, web/API, Active Directory, cloud, mobile, wireless, exploitation, post-exploitation, detection, forensics, and reporting.",
+  "author": {
+    "name": "ALHARAM",
+    "url": "https://github.com/ALHARAMM"
+  },
+  "homepage": "https://github.com/ALHARAMM/Haknet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ALHARAMM/Haknet.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "penetration-testing",
+    "red-team",
+    "security",
+    "agents",
+    "offensive-security"
+  ]
+}
